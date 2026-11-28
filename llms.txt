@@ -4,7 +4,7 @@
 
 - 網址：https://web11.subsidyking.tw/
 - 主題：北部縣市政策與地方新聞
-- 更新：2026-11-28（每日自動更新）
+- 更新：2026-11-29（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
@@ -12,28 +12,28 @@
 - 2026-11-28 「吳興街260巷及284巷18弄排水改善工程」 115/11/30-116/7/27 因分段施工封閉：https://pwd.gov.taipei/News_Content.aspx?n=5C3C29C78077C93E&sms=72544237BBE4C5F6&s=534EF1A09EC01010
 - 2026-11-28 《身心障礙者權利公約 第3次國家報告易讀版》：https://www.nanao.e-land.gov.tw/News_Content.aspx?n=13328&s=413503
 - 2026-11-28 「百花燈影在竹塹」蕭在淦藝師百歲紀念花燈特展專題講座：https://culture.hccg.gov.tw/ch/home.jsp?id=8&parentpath=0,1&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=202611270003&t=MunicipalNews&mserno=201601300140
-- 2026-11-27 臺北4年節電逾4.7億度！ 公私協力讓節能成果化為暖心照護：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=1694CCF6F68091D2
-- 2026-11-27 不實謠言稱慈雲空橋電費由社區出 竹市府駁斥：具公益及公共性 電費由市府支應：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30207&serno=80209338-4c75-47eb-a5a7-cf93767f5eb3
-- 2026-11-27 桃園市政府衛生局辦理「115年桃園市牙醫醫療機構關於醫療品質、病人安全及醫療暴力之業務宣導講座」，請積極鼓勵所屬會員參加。：https://dph.tycg.gov.tw/News_Content.aspx?n=4219&s=2005023
-- 2026-11-27 農地遭法院拍賣也能不課徵土地增值稅？把握30日申請期限！：https://tytax.tycg.gov.tw/News_Content.aspx?n=4436&s=2004814
-- 2026-11-27 活動訊息- 南港東明站-12/03(四)下午2-4點辦理【頑味國際餐飲/台灣頂巧餐飲(德克士炸雞)/萬金工程】小徵：https://eso.gov.taipei/News_Content.aspx?n=903FC867A1BF76F3&sms=9D72E82EC16F3E64&s=B4C53BC2621A900E
-- 2026-11-27 《人間有味》飲食文學講座：https://tylm.tycg.gov.tw/tylm/wSite/ct?xItem=CAL_2c94830da1a08a8301a21c9269230039&detail=2c94830da1a08a8301a21c9269230039&ctNode=38190&mp=1
-- 2026-11-27 因應115年11月29日「2026 GARMIN RUN 馬拉松系列賽-臺北站」活動交通管制，公車配合調整措施：https://pto.gov.taipei/News_Content.aspx?n=D065CCB1467288C8&sms=72544237BBE4C5F6&s=7E1EEA5952AD1DE1
-- 2026-11-27 公告「臺北市115學年度STEAM及新科技教育學生國際參訪見學團」計畫一案：https://www.doe.gov.taipei/News_Content.aspx?n=8E040C375C754678&sms=78D644F2755ACCAA&s=84FFFE57DD69ABF5
-- 2026-11-27 凱道集會活動周邊車多回應說明：https://police.gov.taipei/News_Content.aspx?n=0B762199E50C4AB2&sms=72544237BBE4C5F6&s=B785B83F23468FD0
-- 2026-11-27 南港東明站-12/03(四)下午2-4點辦理【頑味國際餐飲/台灣頂巧餐飲(德克士炸雞)/萬金工程】小徵：https://www.gov.taipei/News_Content.aspx?n=B1167F83E1FE0CD9&sms=9D72E82EC16F3E64&s=B4C53BC2621A900E
-- 2026-11-27 【公告】內政部戶政司全球資訊網將於115年12月4日（星期五）19時30分至23時進行系統版本更新作業，該時段各項服務均暫停。：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=3FC5AC5DFC84B09C
-- 2026-11-27 夏莉絲幼兒園及托嬰中心案 北市府累計裁罰328萬元 皆依法從嚴究責 守護幼兒權益：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=018A14713B8AC3EA
-- 2026-11-27 大安高工-大安高工接待韓國桂山工業高中來訪 深化臺韓技職教育與文化交流：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=70BA400B9C9388AF
-- 2026-11-27 聯醫陽明院區－陽明院區護理科以「降低7A住院病人跌倒率」為主題、榮獲2026年TCIA臺灣持續改善競賽「銅塔獎」：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=4D8BBA3E76A3BEB8
-- 2026-11-27 協助宣導2026臺北客莊音樂影像故事：https://tct.gov.taipei/News_Content.aspx?n=23C6BC73B4B4A956&sms=D8777A06F25F993F&s=70AD55E174A4EED6
-- 2026-11-27 「115年桃園市中小企業智慧製造補助計畫」12/10、12/17辦理線上說明會：https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1999029
-- 2026-11-27 古亭國中-古亭國中樂齡學堂進駐「拾光亭」 樂齡學員歡喜結業：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=213206C9DE572EA2
-- 2026-11-27 私立育達高中-育達高中僑生參與「2026醒吾國際文化交流日」拓展國際視野與升學藍圖：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=0B49304737A7ADF9
-- 2026-11-27 中山國小-中山國小攜手ACC圓通學校 馬達加斯加學童跨海交流：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=BC9F60B7D25D2A12
-- 2026-11-27 大安高工-韓國全國技能競賽績優學校參訪大安高工 深化臺韓技職教育交流：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=404A8323CD9A19C5
-- 2026-11-27 國語實小-Lumos~國語實小點亮一盞燈，帶領孩子看見「國際與和平」的光影：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=58BEB1328F89BD1A
-- 2026-11-27 活動訊息-《我們在一起了，說自家的故事⋯⋯》音樂會12/20登陸北藝：https://police.gov.taipei/News_Content.aspx?n=F8C884B8047C6077&sms=9D72E82EC16F3E64&s=459F4970B961401F
+- 2026-11-28 竹市公共工程完工不斷！海山狗狗公園完工啟用！高虹安市長：落實一區一寵物公園 明年再加碼！：https://dep-construction.hccg.gov.tw/ch/home.jsp?id=7&parentpath=0,1&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=7e804dc4-66b5-4761-a481-c08459ae2556&t=MunicipalNews&mserno=201601300071
+- 2026-11-28 楊梅故事園區「百工百業職人市集」集結六大親子體驗關卡與在地職人故事，邀您週末走進園區感受手作溫度：https://www.tycg.gov.tw/NewsPage_Content.aspx?n=7&s=1999402
+- 2026-11-28 2026臺北城市盃跆拳道邀請賽29日開戰 亞運銅牌林唯均、世錦賽銀牌周柔均代言：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=C5BCAD89615C14A4
+- 2026-11-28 嘉義市政府辦理2026嘉義市國際管樂節，請踴躍參加：https://culture.hccg.gov.tw/ch/home.jsp?id=278&parentpath=0,1&mcustomize=onemessages_view.jsp&toolsflag=Y&dataserno=202611270001&t=HcccbOnes&mserno=201809050001
+- 2026-11-28 就算離職，也要好好說再見，《勞咖會客室》帶你熟悉勞動契約終止相關規定：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=B46E7B6AFDEBF3C2
+- 2026-11-28 企鵝保母講古12月再試行走路減敏：https://www.zoo.gov.taipei/News_Content.aspx?n=BD065B2FA7782989&sms=72544237BBE4C5F6&s=908E3DABDAEBC445
+- 2026-11-28 臺北捷運再傳捷報！臺北車站B3層改造榮獲2026金點設計獎「年度最佳設計獎」：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=22942FBE3AB9A8A8
+- 2026-11-28 海洋委員會海巡署政風室製作《神鬼當鋪-執法倫理篇》動畫影片：https://www.bade.tycg.gov.tw/News_Video_Content.aspx?n=6499&sms=11480&s=1897997
+- 2026-11-28 職場霸凌調查補助申請-啟動公正職場霸凌調查，政府補助挺公司減輕負擔！：https://ilabor.ntpc.gov.tw/CP/3434
+- 2026-11-28 115年地價稅11/30繳納截止！竹市稅務局提醒把握期限 善用e化繳稅還可抽萬元商品券：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=4020eb0b-9b3b-4316-9e5f-ad519f3c2935
+- 2026-11-28 選舉特別企劃：EP.1辨識虛假訊息：https://www.bade.tycg.gov.tw/News_Video_Content.aspx?n=6499&s=1998937
+- 2026-11-28 竹市高達66億不動產無人繼承！地政處教你「關鍵 1 招」 繼承人沒共識也能先登記免挨罰：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=ca8ecac0-adef-4620-a687-098b2262c9fc
+- 2026-11-28 【採訪通知】「2026臺北城市盃跆拳道邀請賽」開幕典禮：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=E9104CE307DDF30D
+- 2026-11-28 115年天母SOGO週年慶登場 士林警加強管制維護交通秩序：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=E49AA698BC2ABE4E
+- 2026-11-28 從綠化營造到永續維護 打造宜居社區環境！竹市社區規劃師培力課程持續推進：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=df69d7a4-b539-4cb8-bc38-7706e94afa2e
+- 2026-11-28 2027年元旦曙光地圖搶先看！：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=FD0BF78C1A83F07C
+- 2026-11-28 紙箱變迷宮、紙玩具動起來！北市幼兒STEAM創思中心親子聯展 大人小孩玩創意：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=F6B1F83ED186D033
+- 2026-11-28 森入城市綠生活 北市環教中心帶民眾發現生態之美：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=737D66DE6EE0D185
+- 2026-11-28 財政部臺北國稅局中北稽徵所稅務宣導：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=57C374EE5FA57E0E
+- 2026-11-28 115年公費流感疫苗與新冠疫苗將於10月1日同步開打 基隆市衛生局呼籲符合資格民眾儘早接種：https://www.klcg.gov.tw/tw/klcg1/1481-323006.html
+- 2026-11-28 基隆市立田徑場蛻變重磅啟用 謝國樑邀韓國瑜共同見證基隆重大運動建設新里程碑：https://www.klcg.gov.tw/tw/development/2631-323149.html
+- 2026-11-28 大溪一號埔頂社宅暨市立醫院大溪分院動土 張市長：打造醫療社宅共構模式完善在地照護：https://news.tycg.gov.tw/News_Content.aspx?n=5016&sms=7885&s=1970235
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
