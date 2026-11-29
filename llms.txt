@@ -4,11 +4,22 @@
 
 - 網址：https://web11.subsidyking.tw/
 - 主題：北部縣市政策與地方新聞
-- 更新：2026-11-29（每日自動更新）
+- 更新：2026-11-30（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-30 王貫英先生紀念圖書館「洄流閱讀・冬至平安」樂齡閱讀活動，翻開歲月的書頁，讓閱讀溫暖冬日！：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=458ABAD03F247D68
+- 2026-11-29 打造有溫度的告別空間 中壢殯葬中心榮獲鑄城獎：https://opc.tycg.gov.tw/News_Content.aspx?n=9330&s=2004558
+- 2026-11-29 竹縣12月社福活動開跑！聖誕同樂、文化體驗邀親子共創幸福記憶：https://www.hsinchu.gov.tw/News_Content.aspx?n=153&s=358459
+- 2026-11-29 年末轉職搶先卡位！北市20家企業642個職缺招募YouBike夜班月薪近5萬、餐飲主廚上看5萬：https://eso.gov.taipei/News_Content.aspx?n=CA7EE51850241773&sms=72544237BBE4C5F6&s=6530753B3A722081
+- 2026-11-29 「2026新竹城市馬拉松」12/6樹林頭公園起跑 高虹安市長：交管措施一次看：https://www.hccg.gov.tw/hccg/app/know/view?module=municipalnews&id=30122&serno=8f3048ae-5e2b-4972-a01e-670bf67ee4bc
+- 2026-11-29 串聯異國美食與地方故事 竹市新住民共創城市走讀新路線 高虹安市長：發掘城市多元文化風貌：https://www.hccg.gov.tw/hccg/app/know/view?module=municipalnews&id=30122&serno=64e90ebb-80ea-4006-a611-06417c2c293b
+- 2026-11-29 兼顧公共安全與樹木健康 中山北路五段及士東路樹木進行修剪作業：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=30847752C087D8F5
+- 2026-11-29 守護北市龜寶!兩溼地喜見原生極度瀕危物種：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=5407BC8B616553AF
+- 2026-11-29 新竹通結合地方產業推限量4款皮卡玻璃御守 高虹安市長邀民眾走進城市願景展：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=70df0932-91ac-4f57-9fed-2786cb6a29d5
+- 2026-11-29 守護孩子每一步 導護志工享好康！北市5萬張集次卡福利升級 服務8次享5大場館優惠：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=D16E762300BC1CCC
+- 2026-11-29 宜居網新增3D建物功能教學：https://land.hccg.gov.tw/news/?mode=data&id=615&parent_id=10004&type_id=10653&vc=9a2d782a47baaa3c4d7260d8236066e6
 - 2026-11-28 「吳興街260巷及284巷18弄排水改善工程」 115/11/30-116/7/27 因分段施工封閉：https://pwd.gov.taipei/News_Content.aspx?n=5C3C29C78077C93E&sms=72544237BBE4C5F6&s=534EF1A09EC01010
 - 2026-11-28 《身心障礙者權利公約 第3次國家報告易讀版》：https://www.nanao.e-land.gov.tw/News_Content.aspx?n=13328&s=413503
 - 2026-11-28 「百花燈影在竹塹」蕭在淦藝師百歲紀念花燈特展專題講座：https://culture.hccg.gov.tw/ch/home.jsp?id=8&parentpath=0,1&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=202611270003&t=MunicipalNews&mserno=201601300140
@@ -23,17 +34,6 @@
 - 2026-11-28 職場霸凌調查補助申請-啟動公正職場霸凌調查，政府補助挺公司減輕負擔！：https://ilabor.ntpc.gov.tw/CP/3434
 - 2026-11-28 115年地價稅11/30繳納截止！竹市稅務局提醒把握期限 善用e化繳稅還可抽萬元商品券：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=4020eb0b-9b3b-4316-9e5f-ad519f3c2935
 - 2026-11-28 選舉特別企劃：EP.1辨識虛假訊息：https://www.bade.tycg.gov.tw/News_Video_Content.aspx?n=6499&s=1998937
-- 2026-11-28 竹市高達66億不動產無人繼承！地政處教你「關鍵 1 招」 繼承人沒共識也能先登記免挨罰：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=ca8ecac0-adef-4620-a687-098b2262c9fc
-- 2026-11-28 【採訪通知】「2026臺北城市盃跆拳道邀請賽」開幕典禮：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=E9104CE307DDF30D
-- 2026-11-28 115年天母SOGO週年慶登場 士林警加強管制維護交通秩序：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=E49AA698BC2ABE4E
-- 2026-11-28 從綠化營造到永續維護 打造宜居社區環境！竹市社區規劃師培力課程持續推進：https://www.hccg.gov.tw/hccg/app/data/view?module=municipalnews&id=30122&serno=df69d7a4-b539-4cb8-bc38-7706e94afa2e
-- 2026-11-28 2027年元旦曙光地圖搶先看！：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=FD0BF78C1A83F07C
-- 2026-11-28 紙箱變迷宮、紙玩具動起來！北市幼兒STEAM創思中心親子聯展 大人小孩玩創意：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=F6B1F83ED186D033
-- 2026-11-28 森入城市綠生活 北市環教中心帶民眾發現生態之美：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=737D66DE6EE0D185
-- 2026-11-28 財政部臺北國稅局中北稽徵所稅務宣導：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=57C374EE5FA57E0E
-- 2026-11-28 115年公費流感疫苗與新冠疫苗將於10月1日同步開打 基隆市衛生局呼籲符合資格民眾儘早接種：https://www.klcg.gov.tw/tw/klcg1/1481-323006.html
-- 2026-11-28 基隆市立田徑場蛻變重磅啟用 謝國樑邀韓國瑜共同見證基隆重大運動建設新里程碑：https://www.klcg.gov.tw/tw/development/2631-323149.html
-- 2026-11-28 大溪一號埔頂社宅暨市立醫院大溪分院動土 張市長：打造醫療社宅共構模式完善在地照護：https://news.tycg.gov.tw/News_Content.aspx?n=5016&sms=7885&s=1970235
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
