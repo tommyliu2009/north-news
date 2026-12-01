@@ -4,11 +4,22 @@
 
 - 網址：https://web11.subsidyking.tw/
 - 主題：北部縣市政策與地方新聞
-- 更新：2026-12-01（每日自動更新）
+- 更新：2026-12-02（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-02 施放爆竹煙火會產生空污及噪音，可以用爆竹煙火電子音效替代！：https://dtdo.gov.taipei/News_Content.aspx?n=F49D72A99FF01E6D&sms=EF042250E10B7F6C&s=05E8119A0CACA7BF
+- 2026-12-02 公告公開展覽玖宏建設股份有限公司擔任實施者擬具之「擬訂臺北市萬華區福星段二小段467-1地號等21筆土地都市更新事業計畫案」書圖，並訂於民國115年12月17日舉辦本案公聽會。：https://dcsd.gov.taipei/News_Content.aspx?n=0BC465B3E114DFB7&sms=572B9625A0886E9F&s=2D951460D84E5098
+- 2026-12-02 招標資訊-116A055「116年度街頭藝人行政服務」招標公告：https://culture.gov.taipei/News_Content.aspx?n=DBBEB8C5A2987DD1&sms=A889C35E530B5FDB&s=3A80AD9E7B29ECC9
+- 2026-12-02 經濟發展局業務助理(薪資比照聘用6等，40,948元-54,301元)：https://www.tycg.gov.tw/News_Content.aspx?n=13&s=2013248
+- 2026-12-02 三民週日影展－Sunday Movies：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=DACE22415044ECFF
+- 2026-12-02 2026反賄選愛臺灣公益宣導影片 無價篇 中選會版：https://www.bade.tycg.gov.tw/News_Video_Content.aspx?n=6547&s=1887977
+- 2026-12-02 網文所指信義區世貿附近路樹為經濟部國貿署管轄假草皮為該單位鋪設：https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=96DE069C82765D1F
+- 2026-12-02 北市兩公園工程雙奪第26屆公共工程金質獎 克服77%陡坡工程挑戰 中埔山公園低度開發 守護淺山生態 跨局處5年整合 化解商圈與交維難題 艋舺公園變身新地標：https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=0FAA3FFC3FE0719C
+- 2026-12-02 2026桃園仙草嘉年華：https://agriculture.tycg.gov.tw/News_Photo_Content.aspx?n=10594&s=2013612
+- 2026-12-02 富岡鐵道藝術生活節、桃園仙草嘉年華12/5登場 蘇俊賓邀民眾走訪楊梅感受小鎮魅力：https://agriculture.tycg.gov.tw/News_Content.aspx?n=10607&s=2013250
+- 2026-12-02 桃園「稅籍及地籍異動即時通」一站式服務再升級！12月1日起擴大服務據點一紙雙申請：https://tytax.tycg.gov.tw/News_Content.aspx?n=4436&s=2013257
 - 2026-12-01 萬華分館12月假日電影院，每週日下午帶您輕鬆看電影！：https://eoc.gov.taipei/News/Detail/1780
 - 2026-12-01 臺北市政府消防局115年12月防災宣導-爆竹煙火施放安全宣導：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=F58A1E9BA8B81B72
 - 2026-12-01 民生分館「準備好的環境，準備好的大人—在日常生活中陪孩子長出獨立與自信」親子講座，歡迎報名！：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=3E613CC612F3CB58
@@ -20,20 +31,9 @@
 - 2026-12-01 115年臺北市家庭收支訪問調查宣導：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=882C78C3BBB822F0
 - 2026-12-01 圖書館年度10大字．選字集章應援季：選字應援拿點數 × 借閱集章換好禮：https://www.gov.taipei/News_Content.aspx?n=B1167F83E1FE0CD9&sms=9D72E82EC16F3E64&s=D51A7425BEDDE9C3
 - 2026-12-01 115年家庭收支調查即日起開始辦理，敬請民眾支持配合。：https://udd.gov.taipei/events/fhqekzq-21446
-- 2026-11-30 王貫英先生紀念圖書館「洄流閱讀・冬至平安」樂齡閱讀活動，翻開歲月的書頁，讓閱讀溫暖冬日！：https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=458ABAD03F247D68
-- 2026-11-30 【全國職場安全健康週宣導】健康生活從日常做起 安全工作從你我開始：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=8F4E6DDD1794942B
-- 2026-11-30 《我們在一起了，說自家的故事⋯⋯》音樂會資訊 ♫金曲音樂創作陣容♫ 米莎 × 邱廉欽 × 徐哲緯 × 吉那 一虎一虎iWhoiWhoo × 邱淑蟬 ✦田調受訪陣容 - 後生文學獎得主✦ 黃硯鋼 ×陳凱琳 ×劉懷仁 ×徐滋妤 廖育辰×張弘政×李悅×張攸旋：https://www.tco.gov.taipei/News_Content.aspx?n=1F887F657E358227&s=1337B308E044839A
-- 2026-11-30 2026臺北客莊音樂影像故事《我們在一起了 _說自家的故事......》音樂會：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=B08E9DDCBEA3F59F
-- 2026-11-30 臺北市立聯合醫院中正門診部115年12月門診公告(舊地址：牯嶺街24號) ，另12月8日至14日因搬遷作業暫停門診服務。(新地址：忠孝東路一段108號7樓)。：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=C3581580AF0D924F
-- 2026-11-30 臺北市政府客家事務委員會辦理2026臺北客莊音樂影像故事《我們在一起了 _說自家的故事......》音樂會：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=E9E361A94FEF96F2
-- 2026-11-30 2027第四十五屆大墩陽光冬令營，寒假1月21日～2月3日 舉辦：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=5E3D9316E9223D4D
-- 2026-11-30 115年10月臺北市重要統計速報已上網！：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=1699DC7663B30CC8
-- 2026-11-30 捷運環狀線北環段CF680B區段標工程預定於115年12月5日至12月6日進行蘆洲區集賢路(中山一路口至集賢路283號間)圍籬調整作業，行經工區請減速慢行通過：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=0BD8ADF45A574DD9
-- 2026-11-30 「勞工退休金月提繳分級表」，業經本部於中華民國115年11月20日以勞動福3字第1150154418號令修正發布，檢送發布令影本（含分級表）1份，請查照。：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=27FE2ABCCAFD62F3
-- 2026-11-30 【宣導】「失智症防治照護政策綱領暨行動方案3.0」：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=6AF7C1B550E5983B
-- 2026-11-30 【投標及開標地點異動】因應本處遷址，115年12月7日起投標文件請送公館企業大樓，並請酌留遞送及開標到場時間。：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=AD6ECF193FCC54F4
-- 2026-11-30 聯醫陽明院區-116年度國定假日門診開診情形：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=860924BAC503540E
-- 2026-11-30 臺北市政府文化局訂定「臺北市政府文化局公共藝術補助申請須知」：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=02F76E1C3B3A696A
+- 2026-12-01 法規沿革-桃園市政府衛生局辦理敬老愛心卡醫療費用補助作業要點：https://law.tycg.gov.tw/LawContentSource.aspx?id=GL002744
+- 2026-12-01 行政流程的數位轉型臺北市政府以「行政簡法、數位加法：核銷從繁瑣到優雅」榮獲第9屆政府服務獎：https://rdec.gov.taipei/News_Content.aspx?n=5C5795B8E5561902&sms=72544237BBE4C5F6&s=C28FF02B15405D8E
+- 2026-12-01 桃園市政府115年11月辦理政策及業務宣導之執行情形表：https://www.bade.tycg.gov.tw/News_Content.aspx?n=8791&s=2013146
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
