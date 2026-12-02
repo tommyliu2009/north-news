@@ -4,11 +4,19 @@
 
 - 網址：https://web11.subsidyking.tw/
 - 主題：北部縣市政策與地方新聞
-- 更新：2026-12-02（每日自動更新）
+- 更新：2026-12-03（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-03 E11 王貫英分館-太陽圖書館「茶香相遇、以茶入香」身心靈講座：https://tpml.gov.taipei/News_Content.aspx?n=62A7F4FDBCEE4612&sms=9D72E82EC16F3E64&s=9D3F5551D9EEFE81
+- 2026-12-03 轉知訊息-文化部辦理116年度「臺灣藝術研究補助」，自115年12月4日起受理申請：https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=32B3AF206F035A76
+- 2026-12-03 轉知彰化縣文化局辦理「磺溪文學第35輯-彰化縣作家作品集」徵集簡章：https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=8D02D20D023F83AE
+- 2026-12-03 緩解信義商圈人車干擾 人行立體連通系統中ATT天橋工程涉及松智公園3株茄苳 移植計劃書經審查核准 已於12月妥善移植新家：https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=0DE530171F8B59E1
+- 2026-12-03 太陽圖書館「茶香相遇、以茶入香」身心靈講座：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=9D3F5551D9EEFE81
+- 2026-12-03 有關國家發展委員會116年度補助「地方創生青年培力工 作站」申請須知1份：https://www.nanao.e-land.gov.tw/News_Content.aspx?n=13328&s=413792
+- 2026-12-03 參加第24屆國際鑑識科學學會年會心得報告：https://www.tycg.gov.tw/News_Content.aspx?n=108&s=1826897
+- 2026-12-03 《新竹市社造培力學習地圖》正式上線！：https://culture.hccg.gov.tw/ch/home.jsp?id=8&parentpath=0,1&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=202612020003&t=MunicipalNews&mserno=201808270004
 - 2026-12-02 施放爆竹煙火會產生空污及噪音，可以用爆竹煙火電子音效替代！：https://dtdo.gov.taipei/News_Content.aspx?n=F49D72A99FF01E6D&sms=EF042250E10B7F6C&s=05E8119A0CACA7BF
 - 2026-12-02 公告公開展覽玖宏建設股份有限公司擔任實施者擬具之「擬訂臺北市萬華區福星段二小段467-1地號等21筆土地都市更新事業計畫案」書圖，並訂於民國115年12月17日舉辦本案公聽會。：https://dcsd.gov.taipei/News_Content.aspx?n=0BC465B3E114DFB7&sms=572B9625A0886E9F&s=2D951460D84E5098
 - 2026-12-02 招標資訊-116A055「116年度街頭藝人行政服務」招標公告：https://culture.gov.taipei/News_Content.aspx?n=DBBEB8C5A2987DD1&sms=A889C35E530B5FDB&s=3A80AD9E7B29ECC9
@@ -20,20 +28,12 @@
 - 2026-12-02 2026桃園仙草嘉年華：https://agriculture.tycg.gov.tw/News_Photo_Content.aspx?n=10594&s=2013612
 - 2026-12-02 富岡鐵道藝術生活節、桃園仙草嘉年華12/5登場 蘇俊賓邀民眾走訪楊梅感受小鎮魅力：https://agriculture.tycg.gov.tw/News_Content.aspx?n=10607&s=2013250
 - 2026-12-02 桃園「稅籍及地籍異動即時通」一站式服務再升級！12月1日起擴大服務據點一紙雙申請：https://tytax.tycg.gov.tw/News_Content.aspx?n=4436&s=2013257
-- 2026-12-01 萬華分館12月假日電影院，每週日下午帶您輕鬆看電影！：https://eoc.gov.taipei/News/Detail/1780
-- 2026-12-01 臺北市政府消防局115年12月防災宣導-爆竹煙火施放安全宣導：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=F58A1E9BA8B81B72
-- 2026-12-01 民生分館「準備好的環境，準備好的大人—在日常生活中陪孩子長出獨立與自信」親子講座，歡迎報名！：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=3E613CC612F3CB58
-- 2026-12-01 民生分館「民生尋寶記」一起來尋找圖書館裡的寶藏吧！：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=1CC02CBD066FAD86
-- 2026-12-01 「第90梯次好書大家讀」主題書展歡迎您來館賞閱！：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=E6F81DF976A242AC
-- 2026-12-01 六合分館：「閱讀騎遇記」主題書展（12月養生保健）：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=AB3586FD0552C5EE
-- 2026-12-01 萬興分館「SEL情緒小學堂」書展邀大小朋友翻閱繪本讀懂心情 培養情緒學習能力：https://www.gov.taipei/News_Content.aspx?n=DB8DBA97CF926C87&sms=9D72E82EC16F3E64&s=DC130773F27CDA2D
-- 2026-12-01 宣導事項-【宣傳】115年12月份公共服務政策溝通短片合輯。：https://health.gov.taipei/News_Content.aspx?n=0062E5969868B0FD&sms=A959FEE6502D221A&s=9923FBBA41FF285A
-- 2026-12-01 115年臺北市家庭收支訪問調查宣導：https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=882C78C3BBB822F0
-- 2026-12-01 圖書館年度10大字．選字集章應援季：選字應援拿點數 × 借閱集章換好禮：https://www.gov.taipei/News_Content.aspx?n=B1167F83E1FE0CD9&sms=9D72E82EC16F3E64&s=D51A7425BEDDE9C3
-- 2026-12-01 115年家庭收支調查即日起開始辦理，敬請民眾支持配合。：https://udd.gov.taipei/events/fhqekzq-21446
-- 2026-12-01 法規沿革-桃園市政府衛生局辦理敬老愛心卡醫療費用補助作業要點：https://law.tycg.gov.tw/LawContentSource.aspx?id=GL002744
-- 2026-12-01 行政流程的數位轉型臺北市政府以「行政簡法、數位加法：核銷從繁瑣到優雅」榮獲第9屆政府服務獎：https://rdec.gov.taipei/News_Content.aspx?n=5C5795B8E5561902&sms=72544237BBE4C5F6&s=C28FF02B15405D8E
-- 2026-12-01 桃園市政府115年11月辦理政策及業務宣導之執行情形表：https://www.bade.tycg.gov.tw/News_Content.aspx?n=8791&s=2013146
+- 2026-12-02 南投縣仁愛鄉已故縣民朱念祥君死亡公告：https://www.longtan.tycg.gov.tw/News_Content.aspx?n=7008&s=2015097
+- 2026-12-02 桃青志工隊116年召募簡章及服務規範：https://youth.tycg.gov.tw/News_Content.aspx?n=11683&s=2014985
+- 2026-12-02 臺北市政府文化局116年度公共藝術補助116年1月15日起受理申請：https://culture.gov.taipei/News_Content.aspx?n=63F36AA6E434AD08&sms=78D644F2755ACCAA&s=DB3B8A2098FD2A3E
+- 2026-12-02 桃園購物節登錄消費突破41億元 張市長：公私協力帶動商機、活絡地方經濟：https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=2014909
+- 2026-12-02 縫合校園與水岸、開啟無邊界生態教室宜蘭縣「蘇澳高灘地水環境改善計畫（第二期）」榮獲第26屆公共工程金質獎佳作：https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=413731
+- 2026-12-02 竹縣客家文藝研習成果搬上電視 客家木屐舞講座即日起開放報名 - 新竹縣政府-行政處：https://gdd.hsinchu.gov.tw/News_Content.aspx?n=1406&s=357930
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
